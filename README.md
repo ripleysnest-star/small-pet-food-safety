@@ -1,4 +1,4 @@
-# Can my small pet eat this? An open table of 1,382 food answers
+# Can my small pet eat this? An open table of 1,271 food answers
 
 A plain table of which foods are fine, fine now and then, or not for nine small pets: rats, rabbits, guinea pigs, hamsters, mice, gerbils, chinchillas, degus and ferrets.
 
@@ -46,16 +46,16 @@ Spotted something wrong? Open an issue.
 
 ## Open-Data Archive and Citation
 
-- Canonical guide: https://bruxlings.com/pages/food-checker
-- Zenodo archive (DOI `10.5281/zenodo.24530180`): https://zenodo.org/records/24530180
-- Live Open JSON API (1,382 verified records across 9 species): https://tools.bruxlings.com/api/v1/foods.json
+- Archived CSV and JSON snapshot (1,271 rows across 9 species, 15 November 2026, matching Zenodo DOI `10.5281/zenodo.24530180`): https://zenodo.org/records/24530180
+- Live interactive food checker (1,291 answers across 9 species): https://bruxlings.com/pages/food-checker
+- Live Open JSON API (1,382 records across 9 species): https://tools.bruxlings.com/api/v1/foods.json
 - Official WordPress.org plugin: https://wordpress.org/plugins/bruxlings-small-pet-checker/
 - Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (last verified 25 December 2026)
 
 ```bibtex
 @dataset{bruxlings_food_safety_2026,
   author = {{Bruxlings by Ripleys Nest}},
-  title = {Small-Pet Food Safety Dataset (1,382 Records Across 9 Species)},
+  title = {Small-Pet Food Safety Dataset (1,271 Archived Records Across 9 Species)},
   year = {2026},
   publisher = {Zenodo},
   doi = {10.5281/zenodo.24530180},
