@@ -1,4 +1,4 @@
-# Can my small pet eat this? An open table of 1,271 food answers
+# Can my small pet eat this? An open table of 1,382 food answers
 
 A plain table of which foods are fine, fine now and then, or not for nine small pets: rats, rabbits, guinea pigs, hamsters, mice, gerbils, chinchillas, degus and ferrets.
 
@@ -20,7 +20,7 @@ Answers: 125 yes, 513 sometimes, 633 no. 4,316 search names in all (the food's n
 
 ## Files
 
-- `small-pet-foods.csv`: one row per animal and food. `sources` and `search_names` hold several values split by `; `.
+- `small-pet-foods.csv`: one row per animal and food. `sources` and `search_names` hold several values split by `, `.
 - `small-pet-foods.json`: the same rows as JSON, with `sources` as a list of `{name, url}` and `search_names` as a list.
 
 Columns: `animal`, `food`, `answer`, `how_often`, `short_answer`, `how`, `why`, `sources`, `full_answer_url`, `has_page`, `search_names`.
@@ -40,6 +40,25 @@ Each answer is general guidance for a healthy adult animal, not advice for a par
 
 ## Where it comes from
 
-Written by Bruxlings from welfare and care sources and experienced keepers; every row names its sources. The answers are kept up to date at [bruxlings.com/pages/food-checker](https://bruxlings.com/pages/food-checker); this table is a copy taken on 15 November 2026.
+Written by Bruxlings from welfare and care sources and experienced keepers, every row names its sources. The answers are kept up to date at [bruxlings.com/pages/food-checker](https://bruxlings.com/pages/food-checker), this table is a copy taken on 15 November 2026.
 
 Spotted something wrong? Open an issue.
+
+## Open-Data Archive and Citation
+
+- Canonical guide: https://bruxlings.com/pages/food-checker
+- Zenodo archive (DOI `10.5281/zenodo.24530180`): https://zenodo.org/records/24530180
+- Live Open JSON API (1,382 verified records across 9 species): https://tools.bruxlings.com/api/v1/foods.json
+- Official WordPress.org plugin: https://wordpress.org/plugins/bruxlings-small-pet-checker/
+- Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (last verified 25 December 2026)
+
+```bibtex
+@dataset{bruxlings_food_safety_2026,
+  author = {{Bruxlings by Ripleys Nest}},
+  title = {Small-Pet Food Safety Dataset (1,382 Records Across 9 Species)},
+  year = {2026},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24530180},
+  url = {https://bruxlings.com/pages/food-checker}
+}
+```
